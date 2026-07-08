@@ -1,0 +1,13 @@
+/workspaces/LEQUOCQUI_WEB/src/main/java/context/DBContext.java
+/workspaces/LEQUOCQUI_WEB/src/main/java/context/DBContext1.java
+/workspaces/LEQUOCQUI_WEB/src/main/java/dao/ProductDAO.java
+/workspaces/LEQUOCQUI_WEB/src/main/java/dao/RecordDAO.java
+/workspaces/LEQUOCQUI_WEB/src/main/java/dao/UserDAO.java
+/workspaces/LEQUOCQUI_WEB/src/main/java/model/Product.java
+/workspaces/LEQUOCQUI_WEB/src/main/java/model/Record.java
+/workspaces/LEQUOCQUI_WEB/src/main/java/model/User.java
+/workspaces/LEQUOCQUI_WEB/src/main/java/servlet/DeleteServlet.java
+/workspaces/LEQUOCQUI_WEB/src/main/java/servlet/EditServlet.java
+/workspaces/LEQUOCQUI_WEB/src/main/java/servlet/LoginServlet.java
+/workspaces/LEQUOCQUI_WEB/src/main/java/servlet/SqlInjectionFilter.java
+/workspaces/LEQUOCQUI_WEB/src/main/java/servlet/StudentServlet.java
